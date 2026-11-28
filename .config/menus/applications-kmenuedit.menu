@@ -78,13 +78,13 @@
    <Filename>qvidcap.desktop</Filename>
   </Exclude>
   <Layout>
-   <Merge type="files"/>
+   <Merge type="files"/>]
+   <Filename>audacious.desktop</Filename>
    <Filename>audacity.desktop</Filename>
    <Filename>fr.handbrake.ghb.desktop</Filename>
    <Filename>org.kde.kdenlive.desktop</Filename>
    <Filename>soundconverter.desktop</Filename>
    <Filename>org.mixxx.Mixxx.desktop</Filename>
-   <Filename>qmmp.desktop</Filename>
    <Filename>org.pulseaudio.pavucontrol.desktop</Filename>
    <Filename>vlc.desktop</Filename>
    <Merge type="menus"/>
