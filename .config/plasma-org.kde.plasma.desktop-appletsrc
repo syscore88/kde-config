@@ -10,13 +10,9 @@ activityId=
 formfactor=2
 immutability=1
 lastScreen=0
-location=3
+location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
-
-[Containments][25][Applets][26]
-immutability=1
-plugin=org.kde.plasma.appmenu
 
 [Containments][25][Applets][27]
 immutability=1
@@ -27,8 +23,8 @@ immutability=1
 plugin=org.kde.plasma.kicker
 
 [Containments][25][Applets][28][Configuration]
-popupHeight=282
-popupWidth=312
+popupHeight=546
+popupWidth=308
 
 [Containments][25][Applets][28][Configuration][ConfigDialog]
 DialogHeight=630
@@ -43,10 +39,6 @@ showIconsRootLevel=true
 showRecentApps=false
 showRecentDocs=false
 useCustomButtonImage=true
-
-[Containments][25][Applets][29]
-immutability=1
-plugin=org.kde.plasma.marginsseparator
 
 [Containments][25][Applets][30]
 immutability=1
@@ -67,10 +59,6 @@ showWeekNumbers=true
 [Containments][25][Applets][30][Configuration][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
-
-[Containments][25][Applets][31]
-immutability=1
-plugin=org.kde.plasma.marginsseparator
 
 [Containments][25][Applets][32]
 immutability=1
@@ -93,10 +81,6 @@ placeDisplayName=Warsaw, Poland, PL
 placeInfo=Warsaw, Poland, PL|756135
 provider=bbcukmet
 
-[Containments][25][Applets][33]
-immutability=1
-plugin=org.kde.plasma.marginsseparator
-
 [Containments][25][Applets][34]
 immutability=1
 plugin=org.kde.plasma.lock_logout
@@ -111,10 +95,6 @@ show_lockScreen=false
 show_requestLogoutScreen=false
 show_requestReboot=true
 show_requestShutDown=true
-
-[Containments][25][Applets][35]
-immutability=1
-plugin=org.kde.plasma.panelspacer
 
 [Containments][25][Applets][36]
 immutability=1
@@ -150,10 +130,10 @@ plugin=org.kde.plasma.marginsseparator
 activityId=
 formfactor=0
 immutability=1
-lastScreen=-1
+lastScreen=0
 location=0
 plugin=org.kde.plasma.systemtray
-popupHeight=573
+popupHeight=565
 popupWidth=440
 wallpaperplugin=org.kde.image
 
@@ -179,6 +159,10 @@ plugin=org.kde.plasma.volume
 
 [Containments][25][Applets][39][Applets][47][Configuration][General]
 migrated=true
+
+[Containments][25][Applets][39][Applets][48]
+immutability=1
+plugin=org.kde.plasma.dwellclicker
 
 [Containments][25][Applets][39][Applets][49]
 immutability=1
@@ -211,8 +195,8 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][25][Applets][39][General]
-extraItems=org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.battery,org.kde.plasma.notifications,org.kde.plasma.bluetooth,org.kde.plasma.keyboardindicator,org.kde.plasma.volume,org.kde.plasma.networkmanagement,org.kde.kscreen,org.kde.plasma.brightness
-knownItems=org.kde.plasma.manage-inputmethod,org.kde.plasma.cameraindicator,org.kde.plasma.brightness,org.kde.plasma.clipboard,org.kde.plasma.mediacontroller,org.kde.plasma.devicenotifier,org.kde.plasma.battery,org.kde.plasma.notifications,org.kde.plasma.keyboardlayout,org.kde.plasma.bluetooth,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.plasma.volume,org.kde.plasma.networkmanagement,org.kde.kscreen
+extraItems=org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.battery,org.kde.plasma.notifications,org.kde.plasma.bluetooth,org.kde.plasma.keyboardindicator,org.kde.plasma.volume,org.kde.plasma.networkmanagement,org.kde.kscreen,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.kupapplet
+knownItems=org.kde.plasma.manage-inputmethod,org.kde.plasma.cameraindicator,org.kde.plasma.brightness,org.kde.plasma.clipboard,org.kde.plasma.mediacontroller,org.kde.plasma.devicenotifier,org.kde.plasma.battery,org.kde.plasma.notifications,org.kde.plasma.keyboardlayout,org.kde.plasma.bluetooth,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.plasma.volume,org.kde.plasma.networkmanagement,org.kde.kscreen,org.kde.plasma.dwellclicker,org.kde.kupapplet
 shownItems=org.kde.plasma.brightness
 
 [Containments][25][Applets][51]
@@ -230,46 +214,73 @@ fontSize=150
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
-[Containments][25][General]
-AppletOrder=26;27;28;29;30;31;32;33;34;35;36;37;38;39;51;52
-
-[Containments][53]
-activityId=
-formfactor=2
-immutability=1
-lastScreen=0
-location=4
-plugin=org.kde.panel
-wallpaperplugin=org.kde.image
-
-[Containments][53][Applets][54]
+[Containments][25][Applets][63]
 immutability=1
 plugin=org.kde.plasma.icontasks
 
-[Containments][53][Applets][54][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][53][Applets][54][Configuration][General]
+[Containments][25][Applets][63][Configuration][General]
 launchers=preferred://filemanager
 
-[Containments][53][General]
-AppletOrder=54
+[Containments][25][Applets][64]
+immutability=1
+plugin=org.kde.plasma.marginsseparator
 
-[Containments][61]
+[Containments][25][Applets][65]
+immutability=1
+plugin=org.kde.plasma.marginsseparator
+
+[Containments][25][Applets][66]
+immutability=1
+plugin=org.kde.plasma.icon
+transient=true
+
+[Containments][25][Applets][66][Configuration]
+localPath=/home/bartek/.local/share/plasma_icons/firefox.desktop
+url=file:///usr/share/applications/firefox.desktop
+
+[Containments][25][Applets][73]
+immutability=1
+plugin=org.kde.plasma.icon
+
+[Containments][25][Applets][73][Configuration]
+localPath=/home/bartek/.local/share/plasma_icons/org.kde.spectacle.desktop
+url=file:///usr/share/applications/org.kde.spectacle.desktop
+
+[Containments][25][Applets][74]
+immutability=1
+plugin=org.kde.plasma.icon
+transient=true
+
+[Containments][25][Applets][74][Configuration]
+localPath=/home/bartek/.local/share/plasma_icons/org.kde.kwrite.desktop
+url=file:///usr/share/applications/org.kde.kwrite.desktop
+
+[Containments][25][General]
+AppletOrder=28;64;34;65;73;63;27;36;37;38;39;30;32;51;52
+
+[Containments][62]
+ItemGeometries-1536x864=
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
-activityId=dcbbfddd-6cc6-44a2-a272-65ab4e7354f2
+activityId=b314e091-7f8b-4dc3-bdcd-0d619421c692
 formfactor=0
 immutability=1
 lastScreen=0
 location=0
 plugin=org.kde.plasma.folder
-wallpaperplugin=org.kde.potd
+wallpaperplugin=org.kde.image
 
-[Containments][61][ConfigDialog]
+[Containments][62][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
-[Containments][61][Wallpaper][org.kde.potd][General]
+[Containments][62][Wallpaper][org.kde.image][General]
+Image=file:///home/bartek/.local/share/wallpapers/wallpaper.jpg
+SlidePaths=/home/bartek/.local/share/wallpapers/,/usr/share/wallpapers/
+
+[Containments][62][Wallpaper][org.kde.potd][General]
 Provider=bing
+
+[ScreenMapping]
+itemsOnDisabledScreens=
+screenMapping=desktop:/3.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/1.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/Plik tekstowy.txt,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/2.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692

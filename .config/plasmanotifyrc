@@ -54,6 +54,12 @@ ShowPopups=false
 ShowBadges=false
 ShowPopups=false
 
+[Jobs]
+PermanentPopups=false
+
+[Notifications]
+LowPriorityPopups=false
+
 [Services][donationmessage]
 ShowInHistory=false
 ShowPopups=false
