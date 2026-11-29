@@ -100,8 +100,7 @@ chmod +x nix.sh
 
 ---
 
-<img width="1920" height="1080" alt="Zrzut ekranu_20260915_202411" src="https://github.com/user-attachments/assets/9e4e2dbe-8267-478b-ae59-cc132e1ce962" />
-
+<img width="1920" height="1080" alt="Zrzut ekranu_20261129_185514" src="https://github.com/user-attachments/assets/54072e51-c954-439a-8862-406cb0800159" />
 
 ### ☕ Support the Project
 
