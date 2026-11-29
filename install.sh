@@ -315,7 +315,7 @@ case "$DISTRO_FAMILY" in
         ;;
     void)
         PACKAGES=(
-            dbus elogind NetworkManager sddm xorg-minimal mesa-dri
+            dbus elogind NetworkManager sddm sddm-kcm layer-shell-qt mesa-dri
             plasma-workspace plasma-desktop kwin xorg-server-xwayland
             plasma-firewall plasma-nm plasma-pa kscreen bluedevil
             kde-gtk-config kinfocenter kio-admin kdeplasma-addons
@@ -490,18 +490,47 @@ if [[ -f "$SCRIPT_DIR/login-wallpaper.png" ]]; then
     sudo install -m 644 -o root -g root "$SCRIPT_DIR/login-wallpaper.png" /usr/share/wallpapers/login-wallpaper.png || true
 fi
 
-PLASMALOGIN_CONF="/etc/plasmalogin.conf"
-GREETER_WALLPAPER_URI="file:///usr/share/wallpapers/login-wallpaper.png"
+if [[ "$DISTRO_FAMILY" == "void" ]]; then
+    sudo mkdir -p /etc/sddm.conf.d || true
+    sudo tee /etc/sddm.conf.d/10-wayland.conf > /dev/null <<'SDDM_WAYLAND_EOF'
+[General]
+DisplayServer=wayland
+GreeterEnvironment=QT_WAYLAND_SHELL_INTEGRATION=layer-shell
 
-if [[ -f "$SCRIPT_DIR/login-wallpaper.png" ]]; then
-    sudo touch "$PLASMALOGIN_CONF"
-    if command -v kwriteconfig6 &>/dev/null; then
-        sudo kwriteconfig6 --file "$PLASMALOGIN_CONF" \
-            --group Greeter --group Wallpaper --group org.kde.image --group General \
-            --key Image "$GREETER_WALLPAPER_URI" || true
-        sudo chmod 644 "$PLASMALOGIN_CONF" || true
-    else
-        set_kde_ini_key "$PLASMALOGIN_CONF" "[Greeter][Wallpaper][org.kde.image][General]" "Image" "$GREETER_WALLPAPER_URI" 1
+[Wayland]
+CompositorCommand=kwin_wayland --drm --no-lockscreen --no-global-shortcuts
+SDDM_WAYLAND_EOF
+    sudo chmod 644 /etc/sddm.conf.d/10-wayland.conf || true
+
+    set_kde_ini_key "/etc/sddm.conf.d/kde_settings.conf" "[Theme]" "Current" "breeze" 1
+
+    if [[ -f "$SCRIPT_DIR/login-wallpaper.png" ]]; then
+        SDDM_BREEZE_USER_CONF="/usr/share/sddm/themes/breeze/theme.conf.user"
+        sudo mkdir -p /usr/share/sddm/themes/breeze || true
+        if command -v kwriteconfig6 &>/dev/null; then
+            sudo touch "$SDDM_BREEZE_USER_CONF"
+            sudo kwriteconfig6 --file "$SDDM_BREEZE_USER_CONF" --group General --key type "image" || true
+            sudo kwriteconfig6 --file "$SDDM_BREEZE_USER_CONF" --group General --key background "/usr/share/wallpapers/login-wallpaper.png" || true
+            sudo chmod 644 "$SDDM_BREEZE_USER_CONF" || true
+        else
+            set_kde_ini_key "$SDDM_BREEZE_USER_CONF" "[General]" "type" "image" 1
+            set_kde_ini_key "$SDDM_BREEZE_USER_CONF" "[General]" "background" "/usr/share/wallpapers/login-wallpaper.png" 1
+        fi
+    fi
+else
+    PLASMALOGIN_CONF="/etc/plasmalogin.conf"
+    GREETER_WALLPAPER_URI="file:///usr/share/wallpapers/login-wallpaper.png"
+
+    if [[ -f "$SCRIPT_DIR/login-wallpaper.png" ]]; then
+        sudo touch "$PLASMALOGIN_CONF"
+        if command -v kwriteconfig6 &>/dev/null; then
+            sudo kwriteconfig6 --file "$PLASMALOGIN_CONF" \
+                --group Greeter --group Wallpaper --group org.kde.image --group General \
+                --key Image "$GREETER_WALLPAPER_URI" || true
+            sudo chmod 644 "$PLASMALOGIN_CONF" || true
+        else
+            set_kde_ini_key "$PLASMALOGIN_CONF" "[Greeter][Wallpaper][org.kde.image][General]" "Image" "$GREETER_WALLPAPER_URI" 1
+        fi
     fi
 fi
 
