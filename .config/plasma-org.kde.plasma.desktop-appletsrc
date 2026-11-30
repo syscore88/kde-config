@@ -14,6 +14,19 @@ location=4
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
+[Containments][25][Applets][109]
+immutability=1
+plugin=org.kde.plasma.icontasks
+
+[Containments][25][Applets][109][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][25][Applets][109][Configuration][General]
+iconSpacing=3
+indicateAudioStreams=false
+launchers=preferred://filemanager,preferred://browser,applications:firefox.desktop,applications:discord.desktop,applications:org.telegram.desktop.desktop,applications:org.kde.okular.desktop,applications:org.kde.kwrite.desktop,applications:org.kde.gwenview.desktop,applications:io.github.Faugus.faugus-launcher.desktop,applications:audacious.desktop
+
 [Containments][25][Applets][27]
 immutability=1
 plugin=org.kde.plasma.panelspacer
@@ -101,8 +114,8 @@ immutability=1
 plugin=org.kde.plasma.calculator
 
 [Containments][25][Applets][36][Configuration]
-popupHeight=298
-popupWidth=289
+popupHeight=350
+popupWidth=388
 
 [Containments][25][Applets][38]
 immutability=1
@@ -196,19 +209,6 @@ fontSize=150
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
-[Containments][25][Applets][63]
-immutability=1
-plugin=org.kde.plasma.icontasks
-
-[Containments][25][Applets][63][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][25][Applets][63][Configuration][General]
-indicateAudioStreams=false
-interactiveMute=false
-launchers=preferred://filemanager
-
 [Containments][25][Applets][73]
 immutability=1
 plugin=org.kde.plasma.icon
@@ -222,8 +222,8 @@ immutability=1
 plugin=org.kde.plasma.notes
 
 [Containments][25][Applets][83][Configuration]
-popupHeight=283
-popupWidth=440
+popupHeight=275
+popupWidth=469
 
 [Containments][25][Applets][83][Configuration][ConfigDialog]
 DialogHeight=630
@@ -260,13 +260,13 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][25][General]
-AppletOrder=28;86;34;85;73;87;63;27;36;83;38;39;30;32;51;52
+AppletOrder=28;86;34;85;73;87;109;27;36;83;38;39;30;32;51;52
 
-[Containments][62]
+[Containments][88]
 ItemGeometries-1536x864=
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
-activityId=b314e091-7f8b-4dc3-bdcd-0d619421c692
+activityId=afda44eb-7480-4be2-bf12-42fa4934bf15
 formfactor=0
 immutability=1
 lastScreen=0
@@ -274,18 +274,16 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.potd
 
-[Containments][62][ConfigDialog]
+[Containments][88][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
-[Containments][62][Wallpaper][org.kde.image][General]
+[Containments][88][Wallpaper][org.kde.image][General]
 Image=file:///home/bartek/.local/share/wallpapers/wallpaper.jpg
-SlidePaths=/home/bartek/.local/share/wallpapers/,/usr/share/wallpapers/
 
-[Containments][62][Wallpaper][org.kde.potd][General]
+[Containments][88][Wallpaper][org.kde.potd][General]
 Provider=bing
-UpdateOverMeteredConnection=1
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/2.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/3.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/Plik tekstowy.txt,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/1.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692
+screenMapping=desktop:/3.png,0,afda44eb-7480-4be2-bf12-42fa4934bf15,desktop:/2.png,0,afda44eb-7480-4be2-bf12-42fa4934bf15,desktop:/1.png,0,afda44eb-7480-4be2-bf12-42fa4934bf15,desktop:/Plik tekstowy.txt,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/2.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/1.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/3.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/Plik tekstowy.txt,0,afda44eb-7480-4be2-bf12-42fa4934bf15
