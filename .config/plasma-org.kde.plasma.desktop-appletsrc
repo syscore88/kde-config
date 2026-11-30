@@ -24,7 +24,7 @@ plugin=org.kde.plasma.kicker
 
 [Containments][25][Applets][28][Configuration]
 popupHeight=305
-popupWidth=308
+popupWidth=312
 
 [Containments][25][Applets][28][Configuration][ConfigDialog]
 DialogHeight=630
@@ -200,7 +200,13 @@ plugin=org.kde.plasma.showdesktop
 immutability=1
 plugin=org.kde.plasma.icontasks
 
+[Containments][25][Applets][63][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
 [Containments][25][Applets][63][Configuration][General]
+indicateAudioStreams=false
+interactiveMute=false
 launchers=preferred://filemanager
 
 [Containments][25][Applets][73]
@@ -211,78 +217,6 @@ plugin=org.kde.plasma.icon
 localPath=/home/bartek/.local/share/plasma_icons/org.kde.spectacle.desktop
 url=file:///usr/share/applications/org.kde.spectacle.desktop
 
-[Containments][25][Applets][75]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][75][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/firefox.desktop
-url=file:///usr/share/applications/firefox.desktop
-
-[Containments][25][Applets][76]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][76][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/discord.desktop
-url=file:///usr/share/applications/discord.desktop
-
-[Containments][25][Applets][77]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][77][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/org.telegram.desktop.desktop
-url=file:///usr/share/applications/org.telegram.desktop.desktop
-
-[Containments][25][Applets][78]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][78][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/org.kde.gwenview.desktop
-url=file:///usr/share/applications/org.kde.gwenview.desktop
-
-[Containments][25][Applets][79]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][79][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/org.kde.okular.desktop
-url=file:///usr/share/applications/org.kde.okular.desktop
-
-[Containments][25][Applets][80]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][80][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/audacious.desktop
-url=file:///usr/share/applications/audacious.desktop
-
-[Containments][25][Applets][81]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][81][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/io.github.Faugus.faugus-launcher.desktop
-url=file:///usr/share/applications/io.github.Faugus.faugus-launcher.desktop
-
-[Containments][25][Applets][82]
-immutability=1
-plugin=org.kde.plasma.icon
-transient=true
-
-[Containments][25][Applets][82][Configuration]
-localPath=/home/bartek/.local/share/plasma_icons/org.kde.kwrite.desktop
-url=file:///usr/share/applications/org.kde.kwrite.desktop
-
 [Containments][25][Applets][83]
 immutability=1
 plugin=org.kde.plasma.notes
@@ -291,8 +225,12 @@ plugin=org.kde.plasma.notes
 popupHeight=283
 popupWidth=440
 
+[Containments][25][Applets][83][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
 [Containments][25][Applets][83][Configuration][General]
-color=black
+color=translucent
 cursorPosition=0
 fontSize=10
 noteId=c23b8ebe-d2e3-48a9-a520-fbba79cc91
@@ -346,7 +284,8 @@ SlidePaths=/home/bartek/.local/share/wallpapers/,/usr/share/wallpapers/
 
 [Containments][62][Wallpaper][org.kde.potd][General]
 Provider=bing
+UpdateOverMeteredConnection=1
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/1.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/Plik tekstowy.txt,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/3.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/2.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692
+screenMapping=desktop:/2.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/3.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/Plik tekstowy.txt,0,b314e091-7f8b-4dc3-bdcd-0d619421c692,desktop:/1.png,0,b314e091-7f8b-4dc3-bdcd-0d619421c692
