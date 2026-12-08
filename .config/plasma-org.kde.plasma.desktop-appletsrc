@@ -21,6 +21,12 @@ wallpaperplugin=org.kde.potd
 DialogHeight=630
 DialogWidth=810
 
+[Containments][111][General]
+changedPositions={}
+lastResolution=1920x1080
+positions={"1920x1080":["1","17"]}
+sortMode=-1
+
 [Containments][111][Wallpaper][org.kde.image][General]
 Image=file:///home/bartek/.local/share/wallpapers/wallpaper.jpg
 SlidePaths=/home/bartek/.local/share/wallpapers/,/usr/share/wallpapers/
@@ -43,7 +49,7 @@ plugin=org.kde.plasma.kicker
 
 [Containments][112][Applets][113][Configuration]
 popupHeight=305
-popupWidth=312
+popupWidth=308
 
 [Containments][112][Applets][113][Configuration][ConfigDialog]
 DialogHeight=630
@@ -109,7 +115,7 @@ DialogWidth=810
 [Containments][112][Applets][119][Configuration][General]
 iconSpacing=3
 indicateAudioStreams=false
-launchers=applications:org.kde.spectacle.desktop,preferred://filemanager
+launchers=applications:org.kde.spectacle.desktop,preferred://filemanager,
 
 [Containments][112][Applets][120]
 immutability=1
@@ -260,23 +266,42 @@ placeDisplayName=Warsaw, Poland, PL
 placeInfo=Warsaw, Poland, PL|756135
 provider=bbcukmet
 
-[Containments][112][Applets][139]
-immutability=1
-plugin=org.kde.netspeedWidget
-
-[Containments][112][Applets][139][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][112][Applets][139][Configuration][General]
-fontSize=150
-
 [Containments][112][Applets][140]
 immutability=1
 plugin=org.kde.plasma.showdesktop
 
+[Containments][112][Applets][145]
+immutability=1
+plugin=org.kde.plasma.systemmonitor.net
+
+[Containments][112][Applets][145][Configuration]
+CurrentPreset=org.kde.plasma.systemmonitor
+popupHeight=91
+popupWidth=156
+
+[Containments][112][Applets][145][Configuration][Appearance]
+chartFace=org.kde.ksysguard.textonly
+showTitle=true
+title=Szybkość sieci
+
+[Containments][112][Applets][145][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][112][Applets][145][Configuration][SensorColors]
+network/all/download=49,91,239
+network/all/upload=239,197,49
+
+[Containments][112][Applets][145][Configuration][SensorLabels]
+network/all/download=↓
+network/all/upload=↑
+
+[Containments][112][Applets][145][Configuration][Sensors]
+highPrioritySensorIds=["network/all/download","network/all/upload"]
+
 [Containments][112][General]
-AppletOrder=113;114;115;116;118;119;120;121;122;123;124;137;138;139;140
+AppletOrder=113;114;115;116;118;119;120;121;122;123;124;137;138;145;140
 
 [ScreenMapping]
 itemsOnDisabledScreens=
+screenMapping=
