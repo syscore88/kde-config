@@ -130,8 +130,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=120,120,120
 
 [General]
-ColorScheme=ciemny
-Name=ciemny
+ColorScheme=Ciemny
+Name=Ciemny
 shadeSortColumn=true
 
 [KDE]

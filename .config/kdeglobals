@@ -135,16 +135,15 @@ ForegroundVisited=120,120,120
 [General]
 AccentColor=146,110,228
 BrowserApplication=google-chrome.desktop
-ColorScheme=ciemny
-ColorSchemeHash=94ac354390c565ae984f53d74553b2803d363527
+ColorSchemeHash=4d06dd94ffa2c312c9c76b0e9d124e53d74db481
 LastUsedCustomAccentColor=146,110,228
 
 [KDE]
 AnimationDurationFactor=0.75
 AutomaticLookAndFeel=true
-DefaultDarkLookAndFeel=ciemny
-DefaultLightLookAndFeel=jasny
-LookAndFeelPackage=ciemny
+DefaultDarkLookAndFeel=Ciemny
+DefaultLightLookAndFeel=Jasny
+LookAndFeelPackage=Ciemny
 ShowDeleteCommand=false
 contrast=4
 frameContrast=0.2

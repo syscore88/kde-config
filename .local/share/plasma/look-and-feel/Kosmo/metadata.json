@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "dupa@gmail.com",
+                "Name": "cycki"
+            }
+        ],
+        "Category": "",
+        "Description": "Motion Splashscreen for Plasma",
+        "Id": "Kosmo",
+        "License": "GPLv3",
+        "Name": "Kosmo",
+        "Website": "https://www.opencode.net/fiutek"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+    "X-Plasma-APIVersion": "2"
+}
+

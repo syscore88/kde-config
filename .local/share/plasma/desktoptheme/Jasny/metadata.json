@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "mymlac@hotmail.com",
+                "Name": "dupcyfer"
+            }
+        ],
+        "Category": "Plasma theme",
+        "Description": "dupa",
+        "Description[zh_CN]": "cyce",
+        "EnabledByDefault": true,
+        "Id": "Jasny",
+        "License": "GPL-3.0",
+        "Name": "Jasny",
+        "Name[zh_CN]": "fiutek",
+        "Version": "6.2.0",
+        "Website": "https://jabadabadu"
+    },
+    "X-Plasma-API": "5.0"
+}
