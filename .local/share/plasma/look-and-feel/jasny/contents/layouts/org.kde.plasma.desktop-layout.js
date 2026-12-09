@@ -7,7 +7,6 @@ var layout = {
             ],
             "config": {
                 "/": {
-                    "ItemGeometries-1536x864": "",
                     "ItemGeometries-1920x1080": "",
                     "ItemGeometriesHorizontal": "",
                     "formfactor": "0",
@@ -95,29 +94,12 @@ var layout = {
                         "/ConfigDialog": {
                             "DialogHeight": "630",
                             "DialogWidth": "810"
-                        }
-                    },
-                    "plugin": "org.kde.plasma.marginsseparator"
-                },
-                {
-                    "config": {
-                        "/": {
-                            "localPath": "/home/bartek/.local/share/plasma_icons/org.kde.spectacle (2).desktop",
-                            "url": "file:///usr/share/applications/org.kde.spectacle.desktop"
-                        }
-                    },
-                    "plugin": "org.kde.plasma.icon"
-                },
-                {
-                    "config": {
-                        "/ConfigDialog": {
-                            "DialogHeight": "630",
-                            "DialogWidth": "810"
                         },
                         "/General": {
                             "iconSpacing": "3",
-                            "indicateAudioStreams": "false",
-                            "launchers": "preferred://filemanager,preferred://browser,applications:firefox.desktop,applications:discord.desktop,applications:org.telegram.desktop.desktop,applications:org.kde.okular.desktop,applications:org.kde.kwrite.desktop,applications:org.kde.gwenview.desktop,applications:io.github.Faugus.faugus-launcher.desktop,applications:audacious.desktop"
+                            "interactiveMute": "false",
+                            "launchers": "applications:org.kde.spectacle.desktop,preferred://filemanager,applications:google-chrome.desktop,applications:firefox.desktop,applications:discord.desktop,applications:org.telegram.desktop.desktop,applications:org.kde.gwenview.desktop,applications:org.kde.okular.desktop,applications:org.kde.kwrite.desktop,applications:io.github.Faugus.faugus-launcher.desktop,applications:audacious.desktop",
+                            "tooltipControls": "false"
                         }
                     },
                     "plugin": "org.kde.plasma.icontasks"
@@ -130,8 +112,8 @@ var layout = {
                 {
                     "config": {
                         "/": {
-                            "popupHeight": "357",
-                            "popupWidth": "396"
+                            "popupHeight": "364",
+                            "popupWidth": "404"
                         }
                     },
                     "plugin": "org.kde.plasma.calculator"
@@ -139,8 +121,8 @@ var layout = {
                 {
                     "config": {
                         "/": {
-                            "popupHeight": "282",
-                            "popupWidth": "477"
+                            "popupHeight": "289",
+                            "popupWidth": "485"
                         },
                         "/ConfigDialog": {
                             "DialogHeight": "630",
@@ -210,15 +192,33 @@ var layout = {
                 },
                 {
                     "config": {
+                        "/": {
+                            "CurrentPreset": "org.kde.plasma.systemmonitor",
+                            "popupHeight": "91",
+                            "popupWidth": "156"
+                        },
+                        "/Appearance": {
+                            "chartFace": "org.kde.ksysguard.textonly",
+                            "showTitle": "true",
+                            "title": "Szybkość sieci"
+                        },
                         "/ConfigDialog": {
                             "DialogHeight": "630",
                             "DialogWidth": "810"
                         },
-                        "/General": {
-                            "fontSize": "150"
+                        "/SensorColors": {
+                            "network/all/download": "49,91,239",
+                            "network/all/upload": "239,197,49"
+                        },
+                        "/SensorLabels": {
+                            "network/all/download": "↓",
+                            "network/all/upload": "↑"
+                        },
+                        "/Sensors": {
+                            "highPrioritySensorIds": "[\"network/all/download\",\"network/all/upload\"]"
                         }
                     },
-                    "plugin": "org.kde.netspeedWidget"
+                    "plugin": "org.kde.plasma.systemmonitor.net"
                 },
                 {
                     "config": {
