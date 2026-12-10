@@ -20,7 +20,7 @@ plugin=org.kde.plasma.kicker
 
 [Containments][112][Applets][113][Configuration]
 popupHeight=305
-popupWidth=308
+popupWidth=312
 
 [Containments][112][Applets][113][Configuration][ConfigDialog]
 DialogHeight=630
@@ -260,25 +260,31 @@ DialogWidth=810
 [Containments][112][Applets][150][Configuration][General]
 iconSpacing=3
 interactiveMute=false
-launchers=applications:org.kde.spectacle.desktop,preferred://filemanager
-tooltipControls=false
+launchers=applications:org.kde.spectacle.desktop,preferred://filemanager,
 
 [Containments][112][General]
 AppletOrder=113;114;115;116;150;120;121;122;123;124;137;138;145;140
 
-[Containments][146]
+[Containments][151]
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
-activityId=bf3f6f8b-21df-47b6-b1a9-bda759e246da
+activityId=a5bbdfe1-0d3c-4afb-bc89-e8f318acbba4
 formfactor=0
 immutability=1
 lastScreen=0
 location=0
 plugin=org.kde.plasma.folder
-wallpaperplugin=org.kde.image
+wallpaperplugin=org.kde.potd
 
-[Containments][146][Wallpaper][org.kde.image][General]
+[Containments][151][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][151][Wallpaper][org.kde.image][General]
 Image=file:///home/bartek/.local/share/wallpapers/wallpaper.jpg
+
+[Containments][151][Wallpaper][org.kde.potd][General]
+Provider=bing
 
 [ScreenMapping]
 itemsOnDisabledScreens=
