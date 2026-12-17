@@ -131,6 +131,7 @@
   <Layout>
    <Merge type="files"/>
    <Filename>BleachBit (Root).desktop</Filename>
+   <Filename>org.cachyos.KernelManager.desktop</Filename>
    <Filename>gay.pancake.lsfg-vk-ui.desktop</Filename>
    <Filename>org.kde.dolphin.desktop</Filename>
    <Filename>ca.desrt.dconf-editor.desktop</Filename>
@@ -141,6 +142,7 @@
    <Filename>org.kde.plasma-systemmonitor.desktop</Filename>
    <Merge type="menus"/>
    <Menuname>Terminal</Menuname>
+   <Filename>org.cachyos.scx-manager.desktop</Filename>
    <Menuname>ScreenSavers</Menuname>
    <Filename>com.shellyorg.shelly.desktop</Filename>
    <Filename>org.pulseaudio.pavucontrol.desktop</Filename>
