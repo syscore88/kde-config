@@ -36,6 +36,8 @@
   <Name>Graphics</Name>
   <Exclude>
    <Filename>org.kde.okular.desktop</Filename>
+   <Filename>vkcube.desktop</Filename>
+   <Filename>vkcubepp.desktop</Filename>
   </Exclude>
   <Layout>
    <Merge type="files"/>
@@ -69,6 +71,8 @@
    <Filename>org.kde.kdebugsettings.desktop</Filename>
    <Filename>wine-winemine.desktop</Filename>
    <Filename>com.shellyorg.shelly.desktop</Filename>
+   <Filename>vkcube.desktop</Filename>
+   <Filename>vkcubepp.desktop</Filename>
   </Include>
  </Menu>
  <Menu>
@@ -156,6 +160,7 @@
    <Filename>linguist.desktop</Filename>
    <Filename>designer.desktop</Filename>
    <Filename>org.kde.kdebugsettings.desktop</Filename>
+   <Filename>vkcubepp.desktop</Filename>
   </Exclude>
   <Layout>
    <Merge type="files"/>
@@ -164,6 +169,7 @@
    <Merge type="menus"/>
    <Menuname>Web Development</Menuname>
    <Menuname>Translation</Menuname>
+   <Filename>vkcube.desktop</Filename>
   </Layout>
  </Menu>
  <Layout>
